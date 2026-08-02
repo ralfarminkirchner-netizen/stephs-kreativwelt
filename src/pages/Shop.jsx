@@ -38,8 +38,11 @@ const Shop = () => {
               <label>Deine Idee</label>
               <textarea rows="5" placeholder="Beschreibe mir, was du dir wünschst..."></textarea>
             </div>
-            <button type="submit" className="cute-button" style={{width: '100%', justifyContent: 'center'}}>
-              Nachricht senden <Send size={20} />
+            <p role="status" style={{ margin: 0, color: 'var(--color-text-muted)' }}>
+              Das Kontaktformular ist eine Vorschau und sendet derzeit keine Daten.
+            </p>
+            <button type="submit" disabled className="cute-button" style={{width: '100%', justifyContent: 'center', opacity: 0.65, cursor: 'not-allowed'}}>
+              Kontakt noch nicht verbunden <Send size={20} />
             </button>
           </form>
         </div>
