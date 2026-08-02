@@ -3,6 +3,8 @@ import { ArrowRight, Star } from 'lucide-react';
 import './Home.css';
 
 const Home = () => {
+  const assetUrl = (path) => `${import.meta.env.BASE_URL}${path}`;
+
   return (
     <div className="home-container container">
       
@@ -24,9 +26,9 @@ const Home = () => {
         <div className="hero-image-wrapper">
           {/* Collage of her crafts/drawings */}
           <div className="collage-box">
-             <img src="/images/steph_bild_1.jpg" alt="Einladung Hund" className="polaroid p-1" />
-             <img src="/images/steph_bild_2.jpg" alt="Einhorn" className="polaroid p-2" />
-             <img src="/images/steph_bild_3.jpg" alt="Elefant" className="polaroid p-3" />
+             <img src={assetUrl('images/steph_bild_1.jpg')} alt="Einladung Hund" className="polaroid p-1" />
+             <img src={assetUrl('images/steph_bild_2.jpg')} alt="Einhorn" className="polaroid p-2" />
+             <img src={assetUrl('images/steph_bild_3.jpg')} alt="Elefant" className="polaroid p-3" />
           </div>
         </div>
       </section>

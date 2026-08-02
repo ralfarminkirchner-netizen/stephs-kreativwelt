@@ -2,11 +2,13 @@ import { useState } from 'react';
 import { Heart } from 'lucide-react';
 import './Gallery.css';
 
+const assetUrl = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 const works = [
-  { id: 1, img: '/images/steph_bild_1.jpg', title: 'Hunde-Einladung', category: 'Basteleien' },
-  { id: 2, img: '/images/steph_bild_2.jpg', title: 'Lila Einhorn', category: 'Basteleien' },
-  { id: 3, img: '/images/steph_bild_3.jpg', title: 'Elefanten-Gesicht', category: 'Zeichnungen' },
-  { id: 4, img: '/images/media__1779624826879.jpg', title: 'Glückstierchen', category: 'Zeichnungen' },
+  { id: 1, img: assetUrl('images/steph_bild_1.jpg'), title: 'Hunde-Einladung', category: 'Basteleien' },
+  { id: 2, img: assetUrl('images/steph_bild_2.jpg'), title: 'Lila Einhorn', category: 'Basteleien' },
+  { id: 3, img: assetUrl('images/steph_bild_3.jpg'), title: 'Elefanten-Gesicht', category: 'Zeichnungen' },
+  { id: 4, img: assetUrl('images/media__1779624826879.jpg'), title: 'Glückstierchen', category: 'Zeichnungen' },
 ];
 
 const Gallery = () => {
