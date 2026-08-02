@@ -8,7 +8,7 @@ const works = [
   { id: 1, img: assetUrl('images/steph_bild_1.jpg'), title: 'Hunde-Einladung', category: 'Basteleien' },
   { id: 2, img: assetUrl('images/steph_bild_2.jpg'), title: 'Lila Einhorn', category: 'Basteleien' },
   { id: 3, img: assetUrl('images/steph_bild_3.jpg'), title: 'Elefanten-Gesicht', category: 'Zeichnungen' },
-  { id: 4, img: assetUrl('images/media__1779624826879.jpg'), title: 'Glückstierchen', category: 'Zeichnungen' },
+  { id: 4, img: assetUrl('images/animal_grid.jpg'), title: 'Glückstierchen', category: 'Zeichnungen' },
 ];
 
 const Gallery = () => {
